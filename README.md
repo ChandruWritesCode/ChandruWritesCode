@@ -13,7 +13,7 @@
     <br><br>
     🌱 <b>Currently building with:</b> Flutter, Firebase, and Java.<br>
     🎯 <b>My Goal:</b> Turning complex problems into clean, reliable software.<br>
-    ⚡ <b>Beyond Development:</b> I am an active competitor on LeetCode and Codeforces, constantly refining my DSA fundamentals.
+    ⚡ <b>Beyond Development:</b> I am an active competitor on LeetCode and Codeforces, constantly refining my DSA fundamentals in C++ and Java.
   </p>
 </div>
 
@@ -28,6 +28,17 @@
   <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="45" height="45"/> </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/> </a>
 </p>
+
+### ⚔️ Competitive Programming Stats
+<div align="center">
+  <a href="https://leetcode.com/u/ChandruWritesCode/">
+    <img src="https://leetcard.jacoblin.cool/ChandruWritesCode?theme=tokyonight&font=Righteous&ext=activity" alt="LeetCode Stats" />
+  </a>
+  <br><br>
+  <a href="https://codeforces.com/profile/Chandru_B.tech_CSE">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Chandru_B.tech_CSE&theme=tokyonight&disable_animations=false" alt="Codeforces Stats" />
+  </a>
+</div>
 
 ### 📊 GitHub Analytics
 <div align="center">
