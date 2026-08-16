@@ -3,6 +3,10 @@
 </h1>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ChandruWritesCode&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=ChandruWritesCode&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
 </p>
 
@@ -11,64 +15,63 @@
 <img align="right" src="https://raw.githubusercontent.com/7wq/7wq/main/coding.gif" alt="Coding Animation" width="280" />
 
 > 💡 **Welcome to my digital workspace!**  
-> I am a second-year **Computer Science Engineering** student at IIIT Kottayam. I specialize in bridging the gap between clean backend logic and fluid user interfaces. Whether it's designing a state-managed Flutter app or optimizing a complex C++ algorithm, I love taking ideas from concept to a production-ready Minimum Viable Product (MVP).
+> I am a second-year **Computer Science Engineering** student at IIIT Kottayam, operating as a freelance app developer. I bridge the gap between heavy backend logic and fluid user interfaces. From engineering a state-managed Flutter app to optimizing complex C++ algorithms, I turn raw ideas into production-ready Minimum Viable Products (MVPs).
 
 <br>
 
-* 🌱 **Currently building with:** Flutter, Firebase, and Java.
-* 🎯 **My Goal:** Turning complex problems into clean, reliable software.
-* ⚡ **Beyond Development:** I treat competitive programming like a sport, constantly refining my DSA fundamentals.
+* 🌱 **Current Stack:** Flutter, Firebase, and Java.
+* 🚀 **Freelance Focus:** Building high-performance cross-platform mobile apps for startups.
+* ⚡ **Algorithmic Edge:** Active competitive programmer on LeetCode & Codeforces, treating DSA like a sport.
+* 📫 **Open To:** Freelance projects, part-time tech internships, and open-source collaboration.
 
 <br clear="both">
 
-### 🛠️ Tech Stack & Tools
-*A unified look at my daily drivers.*
+### 💻 Featured Work
+*A quick look at my top freelance-ready projects.*
+| Project Name | Tech Stack | What it does |
+| :--- | :--- | :--- |
+| 🎬 **[TMDB Movie Explorer](https://github.com/ChandruWritesCode/tmdb_movie_explorer)** | `Flutter` `REST APIs` | A dynamic media explorer integrating external APIs to fetch, parse, and beautifully display massive datasets. |
+
+<br>
+
+### 🛠️ Arsenal & Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,cpp,python,git,github,vscode,androidstudio&theme=dark&perline=10" alt="Skill Icons" />
+    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,cpp,c,python,html,css,js,linux,git,github,vscode,androidstudio&theme=dark&perline=8" alt="Skill Icons" />
   </a>
 </p>
 
 <br>
 
-### 📊 Performance Dashboard
-*Live metrics from my coding profiles.*
+### 📊 Performance & Analytics Dashboard
+*Real-time metrics pulled directly from my coding profiles.*
 
-<table align="center" style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td align="center" style="border: none;">
-      <a href="https://github.com/ChandruWritesCode">
-        <img src="https://github-readme-stats.vercel.app/api?username=ChandruWritesCode&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=1a1b26" alt="GitHub Stats" />
-      </a>
-    </td>
-    <td align="center" style="border: none;">
-      <a href="https://github.com/ChandruWritesCode">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=ChandruWritesCode&theme=tokyonight&hide_border=true&background=1a1b26" alt="GitHub Streak" />
-      </a>
-    </td>
-  </tr>
-  <tr style="border: none;">
-    <td align="center" style="border: none;">
-      <a href="https://leetcode.com/u/ChandruWritesCode/">
-        <img src="https://leetcard.jacoblin.cool/ChandruWritesCode?theme=tokyonight&font=Righteous&ext=activity&bg=1a1b26" alt="LeetCode Stats" />
-      </a>
-    </td>
-    <td align="center" style="border: none;">
-      <a href="https://codeforces.com/profile/Chandru_B.tech_CSE">
-        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Chandru_B.tech_CSE&theme=tokyonight&disable_animations=false&bg=1a1b26" alt="Codeforces Stats" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/ChandruWritesCode">
+    <img src="https://github-readme-stats.vercel.app/api?username=ChandruWritesCode&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=1a1b26" width="48%" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/ChandruWritesCode">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandruWritesCode&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" width="48%" alt="Top Languages" />
+  </a>
+</div>
+<br>
+<div align="center">
+  <a href="https://leetcode.com/u/ChandruWritesCode/">
+    <img src="https://leetcard.jacoblin.cool/ChandruWritesCode?theme=tokyonight&font=Righteous&ext=activity&bg=1a1b26" width="48%" alt="LeetCode Stats" />
+  </a>
+  <a href="https://codeforces.com/profile/Chandru_B.tech_CSE">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Chandru_B.tech_CSE&theme=tokyonight&disable_animations=false&bg=1a1b26" width="48%" alt="Codeforces Stats" />
+  </a>
+</div>
 
 <br>
 
 ### 📫 Let's Connect
 <p align="center">
   <a href="https://www.linkedin.com/in/chandragouda-karegoudra-096414373/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn" />
   </a>
   <a href="mailto:karegoudracm@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&style=flat-square" alt="Email" />
   </a>
 </p>
