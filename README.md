@@ -1,50 +1,35 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+There!+👋;I'm+Chandru;Cross-Platform+App+Developer;Java+%26+C%2B%2B+Problem+Solver;CSE+Student+@+IIIT+Kottayam" alt="Typing Animation" />
-</h1>
+# Hi, I’m Chandru 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ChandruWritesCode&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
+I’m **Chandragouda M K**, a second-year B.Tech Computer Science and Engineering student at **IIIT Kottayam**. I build Flutter apps and solve algorithm problems in Java and C++.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ChandruWritesCode&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
-</p>
+I’m looking for **Flutter and mobile development internships**. [Email me](mailto:karegoudracm@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chandragouda-karegoudra-096414373/)
 
----
+## What I’m building
 
-<img align="right" src="https://raw.githubusercontent.com/7wq/7wq/main/coding.gif" alt="Coding Animation" width="280" />
+I’m learning FastAPI by building [**RankForge**](https://github.com/ChandruWritesCode/RankForge), a competitive programming tracker. I’m starting with Codeforces profiles and working on how the API handles missing users, timeouts and rate limits.
 
-> 💡 **Welcome to my digital workspace!**  
-> I am a second-year **Computer Science Engineering** student at IIIT Kottayam, operating as a freelance app developer. I bridge the gap between heavy backend logic and fluid user interfaces. From engineering a state-managed Flutter app to optimizing complex C++ algorithms, I turn raw ideas into production-ready Minimum Viable Products (MVPs).
+## Featured apps
 
-<br>
+| Project | My work |
+| --- | --- |
+| [**IIITK Events**](https://github.com/ChandruWritesCode/iiitk_events) | Built a Flutter app where students can post, search and save campus events. Firestore keeps saved and posted lists up to date in real time. |
+| [**Elephant**](https://github.com/ChandruWritesCode/Elephant) | Developed the Flutter frontend for an open-source messaging app. I connected direct and group chats to REST APIs and WebSockets. |
+| [**TMDB Movie Explorer**](https://github.com/ChandruWritesCode/tmdb_movie_explorer) | Built movie search and trailer playback. I added debounced search, cached images and saved watched movies and ratings locally. |
 
-* 🌱 **Current Stack:** Flutter, Firebase, and Java.
-* 🚀 **Freelance Focus:** Building high-performance cross-platform mobile apps for startups.
-* ⚡ **Algorithmic Edge:** Active competitive programmer on LeetCode & Codeforces, treating DSA like a sport.
-* 📫 **Open To:** Freelance projects, part-time tech internships, and open-source collaboration.
+## Hackathons
 
-<br clear="both">
+- Placed **second** in the Google Developer Groups (GDG) hackathon at IIIT Kottayam.
+- Qualified to represent IIIT Kottayam at **Smart India Hackathon 2026**.
 
-### 💻 Featured Work
-*A quick look at my top freelance-ready projects.*
-| Project Name | Tech Stack | What it does |
-| :--- | :--- | :--- |
-| 🎬 **[TMDB Movie Explorer](https://github.com/ChandruWritesCode/tmdb_movie_explorer)** | `Flutter` `REST APIs` | A dynamic media explorer integrating external APIs to fetch, parse, and beautifully display massive datasets. |
+## Tools and interests
 
-<br>
+- **Mobile** — Flutter, Dart, Provider, Firebase Authentication and Cloud Firestore
+- **Programming** — Java, C++, Python, C and JavaScript
+- **Linux** — I customize my Fedora desktop with Hyprland on Wayland and use Bash and systemd to automate recurring tasks.
+- **Competitive programming** — [Codeforces](https://codeforces.com/profile/Chandru_B.tech_CSE) · [LeetCode](https://leetcode.com/u/ChandruWritesCode/)
 
-### 🛠️ Arsenal & Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,cpp,c,python,html,css,js,linux,git,github,vscode,androidstudio&theme=dark&perline=8" alt="Skill Icons" />
-  </a>
-</p>
-
-<br>
-
-### 📊 Performance & Analytics Dashboard
-*Real-time metrics pulled directly from my coding profiles.*
+<details>
+<summary>GitHub and coding activity</summary>
 
 <div align="center">
   <a href="https://github.com/ChandruWritesCode">
@@ -64,14 +49,4 @@
   </a>
 </div>
 
-<br>
-
-### 📫 Let's Connect
-<p align="center">
-  <a href="https://www.linkedin.com/in/chandragouda-karegoudra-096414373/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn" />
-  </a>
-  <a href="mailto:karegoudracm@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&style=flat-square" alt="Email" />
-  </a>
-</p>
+</details>
