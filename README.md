@@ -1,14 +1,16 @@
-# Hi, I’m Chandru 👋
+<img src="./terminal.svg" width="100%" alt="Chandru’s Fedora terminal showing a cherry tree, a cat and his Flutter developer profile" />
+
+### `❯ whoami`  Hi, I’m Chandru 👋
 
 I’m **Chandragouda M K**, a second-year B.Tech Computer Science and Engineering student at **IIIT Kottayam**. I build Flutter apps and solve algorithm problems in Java and C++.
 
 I’m looking for **Flutter and mobile development internships**. [Email me](mailto:karegoudracm@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chandragouda-karegoudra-096414373/)
 
-## What I’m building
+### `❯ cat ~/now.md`  What I’m building
 
 I’m learning FastAPI by building [**RankForge**](https://github.com/ChandruWritesCode/RankForge), a competitive programming tracker. I’m starting with Codeforces profiles and working on how the API handles missing users, timeouts and rate limits.
 
-## Featured apps
+### `❯ ls ~/projects`  Featured apps
 
 | Project | My work |
 | --- | --- |
@@ -16,17 +18,19 @@ I’m learning FastAPI by building [**RankForge**](https://github.com/ChandruWri
 | [**Elephant**](https://github.com/ChandruWritesCode/Elephant) | Developed the Flutter frontend for an open-source messaging app. I connected direct and group chats to REST APIs and WebSockets. |
 | [**TMDB Movie Explorer**](https://github.com/ChandruWritesCode/tmdb_movie_explorer) | Built movie search and trailer playback. I added debounced search, cached images and saved watched movies and ratings locally. |
 
-## Hackathons
+### `❯ cat ~/awards.md`  Hackathons
 
 - Placed **second** in the Google Developer Groups (GDG) hackathon at IIIT Kottayam.
 - Qualified to represent IIIT Kottayam at **Smart India Hackathon 2026**.
 
-## Tools and interests
+### `❯ env`  Tools and interests
 
 - **Mobile** — Flutter, Dart, Provider, Firebase Authentication and Cloud Firestore
 - **Programming** — Java, C++, Python, C and JavaScript
 - **Linux** — I customize my Fedora desktop with Hyprland on Wayland and use Bash and systemd to automate recurring tasks.
 - **Competitive programming** — [Codeforces](https://codeforces.com/profile/Chandru_B.tech_CSE) · [LeetCode](https://leetcode.com/u/ChandruWritesCode/)
+
+<img src="./activity.svg" width="100%" alt="Animated contribution calendar with a pixel cat collecting dots across the past year" />
 
 <details>
 <summary>GitHub and coding activity</summary>
